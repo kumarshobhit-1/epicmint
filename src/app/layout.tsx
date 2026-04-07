@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { AuthProvider } from '@/contexts/auth-context';
 import { ThemeProvider as NextThemesProvider } from '@/contexts/theme-context';
 import { ThemeProvider } from '@/components/ui/theme-system';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { Providers } from './providers';
@@ -88,6 +89,7 @@ export default function RootLayout({
                   {/* <DeploymentHistory /> */}
                   <SearchPerformanceDashboard />
                   <Toaster />
+                  <SpeedInsights />
                 </Providers>
               </AuthProvider>
             </ErrorBoundary>
